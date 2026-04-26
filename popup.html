@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>爱壹帆 → 豆瓣</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hdr">
+    <h1>YFSP <span class="arrow">→</span> 豆瓣</h1>
+    <button id="rescan" class="btn-secondary" title="重新扫描页面">↻ 重新扫描</button>
+  </header>
+
+  <div id="status" class="status">正在扫描…</div>
+
+  <div id="toolbar" class="toolbar" hidden>
+    <input id="filter" type="search" placeholder="过滤标题…" autocomplete="off">
+    <span id="count" class="count"></span>
+  </div>
+
+  <ul id="list" class="list"></ul>
+
+  <footer class="ftr">
+    <small>共 <span id="totalCount">0</span> 部 · 点击「豆瓣」按钮跳转</small>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
